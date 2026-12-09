@@ -1,6 +1,6 @@
 import os
 
-LINE = "For a year Eli left the porch light on for his runaway daughter, and tonight he turned it off, because she had come home and switched it on herself."
+LINE = "For a year Eli kept the porch light burning for his runaway daughter, and tonight he turned it off, because she had come home and switched it on herself."
 
 os.makedirs("/output", exist_ok=True)
 os.chmod("/output", 0o755)
