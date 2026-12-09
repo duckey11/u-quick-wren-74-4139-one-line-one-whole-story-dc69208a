@@ -4,7 +4,7 @@
 
 # One Line, One Whole Story
 
-A single sentence about a father, a porch light, and the night his waiting finally ends.
+One sentence follows a father who leaves the porch light on for his runaway daughter, until the night she walks back through the door and the waiting is over.
 
 ## Run it
 
