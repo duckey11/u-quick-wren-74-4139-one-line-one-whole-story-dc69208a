@@ -4,7 +4,7 @@
 
 # One Line, One Whole Story
 
-One sentence follows a father who leaves the porch light on for his runaway daughter, until the night she walks back through the door and the waiting is over.
+A father keeps the porch light lit for a whole year while his daughter is gone, and the story turns on one night when the light goes out for a new reason. She is home, and she is the one who switches it on. The whole arc, waiting, return, and homecoming, fits inside a single sentence.
 
 ## Run it
 
