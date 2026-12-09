@@ -5,19 +5,18 @@ STORY = "For a year Eli kept the porch light burning for his runaway daughter, a
 TARGET = Path("/output") / "entry.txt"
 
 
-def ready_folder(folder):
-    folder.mkdir(parents=True, exist_ok=True)
-    folder.chmod(0o755)
+def ensure_parent(path):
+    path.parent.mkdir(parents=True, exist_ok=True)
 
 
-def store_sentence(path, sentence):
+def save_entry(path, sentence):
     path.write_bytes(sentence.encode("utf-8"))
     path.chmod(0o644)
 
 
 def run():
-    ready_folder(TARGET.parent)
-    store_sentence(TARGET, STORY)
+    ensure_parent(TARGET)
+    save_entry(TARGET, STORY)
 
 
 if __name__ == "__main__":
